@@ -1,0 +1,43 @@
+# Django
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+dist/
+build/
+.Python
+env/
+venv/
+.venv
+
+# Database
+db.sqlite3
+*.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local
+OpenShopAPITestCollectionAndEnvironment/
+submission/
+prepare-submission.sh
+SUBMISSION_CHECKLIST.md
+SUBMISSION_READY.md
